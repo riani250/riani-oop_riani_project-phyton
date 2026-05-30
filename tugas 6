@@ -1,0 +1,9 @@
+edi = 2
+sani = 3
+beto = 5
+
+jarak=beto*1000
+if jarak <=3000:
+   print("jarak aman")
+else:
+   print("jarak terlalu jauh")
